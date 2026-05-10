@@ -1,4 +1,10 @@
 import { faClipboardCheck, faMagnifyingGlassChart, faShieldHeart } from '@fortawesome/free-solid-svg-icons'
+import auditImage from '../assets/Service/audit.png'
+import conventionImage from '../assets/Service/convention.png'
+import medecineImage from '../assets/Service/medecine.png'
+import negociationImage from '../assets/Service/negociation.png'
+import optimisationImage from '../assets/Service/optimisation.png'
+import securiteImage from '../assets/Service/securite.png'
 
 export const navItems = [
   { id: 'services', label: 'Services' },
@@ -12,40 +18,34 @@ export const trustLogos = ['SONAS', 'Rawbank', 'Kamoa', 'Orange RDC', 'HÔPITAL 
 export const services = [
   {
     title: 'Convention de prise en charge médicale',
-    image:
-      'https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?auto=format&fit=crop&w=1200&q=80',
+    image: conventionImage,
   },
   {
     title: 'Renégociation des conventions existantes',
-    image:
-      'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80',
+    image: negociationImage,
   },
   {
     title: 'Audit de la facturation des soins de santé',
-    image:
-      'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80',
+    image: auditImage,
   },
   {
     title: 'Médecine du travail',
-    image:
-      'https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1200&q=80',
+    image: medecineImage,
   },
   {
     title: 'Sécurité et santé des employés',
-    image:
-      'https://images.unsplash.com/photo-1598257006458-087169a1f08d?auto=format&fit=crop&w=1200&q=80',
+    image: securiteImage,
   },
   {
     title: 'Optimisation des processus de facturation',
-    image:
-      'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80',
+    image: optimisationImage,
   },
 ]
 
 export const stats = [
-  { value: 13, suffix: ' K', label: 'Conventionés' },
+  { value: 13, suffix: ' K', label: 'Conventionnés' },
   { value: 29, suffix: ' +', label: 'Sociétés & Institutions' },
-  { value: 50, suffix: ' +', label: 'Hopitaux' },
+  { value: 50, suffix: ' +', label: 'Hôpitaux' },
 ]
 
 export const reasons = [
