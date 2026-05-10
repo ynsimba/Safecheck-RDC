@@ -927,8 +927,10 @@ function App() {
 
       <motion.section className="bg-cloud py-20" {...sectionTransition}>
         <div className="section-shell mx-auto grid max-w-5xl gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {stats.map((stat) => (
-            <Counter key={stat.label} value={stat.value} suffix={stat.suffix} label={stat.label} />
+          {stats.map((stat, index) => (
+            <Reveal key={stat.label} delay={index * 0.08}>
+              <Counter value={stat.value} suffix={stat.suffix} label={stat.label} />
+            </Reveal>
           ))}
         </div>
       </motion.section>
@@ -1032,7 +1034,8 @@ function App() {
           <motion.blockquote
             key={testimonial.name}
             initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.35 }}
             transition={{ duration: 0.55 }}
             className="rounded-3xl border border-white/15 bg-white/10 p-8 backdrop-blur-xl"
           >
@@ -1237,6 +1240,7 @@ function App() {
 
       <footer className="bg-[#162943] py-14 text-white/85">
         <div className="section-shell grid gap-10 md:grid-cols-2 lg:grid-cols-5">
+          <Reveal delay={0}>
           <div>
             <img
               src={logoImage}
@@ -1249,6 +1253,8 @@ function App() {
             />
             <p className="mt-3 text-sm font-semibold text-white">Pour des soins justes et de qualité.</p>
           </div>
+          </Reveal>
+          <Reveal delay={0.06}>
           <div>
             <h4 className="font-semibold text-white">Navigation</h4>
             <ul className="mt-4 space-y-2 text-sm">
@@ -1261,6 +1267,8 @@ function App() {
               ))}
             </ul>
           </div>
+          </Reveal>
+          <Reveal delay={0.12}>
           <div>
             <h4 className="font-semibold text-white">Services</h4>
             <ul className="mt-4 space-y-2 text-sm">
@@ -1269,6 +1277,8 @@ function App() {
               ))}
             </ul>
           </div>
+          </Reveal>
+          <Reveal delay={0.18}>
           <div>
             <h4 className="font-semibold text-white">Legal</h4>
             <ul className="mt-4 space-y-2 text-sm">
@@ -1289,6 +1299,8 @@ function App() {
               </li>
             </ul>
           </div>
+          </Reveal>
+          <Reveal delay={0.24}>
           <div>
             <h4 className="font-semibold text-white">Newsletter</h4>
             <div className="mt-4 flex rounded-xl border border-white/20 bg-white/5 p-1">
@@ -1318,6 +1330,7 @@ function App() {
               </a>
             </div>
           </div>
+          </Reveal>
         </div>
         <div className="section-shell mt-14 border-t border-white/30 pt-6 text-xs text-white/80">
           <p>©2026. Safecheck RDC. All Rights Reserved | Designed by Yves NSIMBA.</p>
